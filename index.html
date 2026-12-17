@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10091f">
+  <meta name="theme-color" content="#2a1018">
   <meta name="description" content="Tia Moncy — BCA (Honours) student exploring web development, data analysis, AI and cloud technologies.">
   <title>Tia Moncy | Developer Portfolio</title>
 
@@ -14,16 +14,16 @@
 
   <style>
     :root {
-      --bg: #0d0918;
-      --bg-soft: #130d22;
-      --panel: rgba(28, 18, 47, .72);
-      --panel-solid: #1a1230;
-      --text: #f7f2ff;
-      --muted: #b9aecb;
-      --purple: #b78aff;
-      --purple-bright: #d0aaff;
-      --line: rgba(190, 145, 255, .20);
-      --glow: rgba(159, 100, 255, .18);
+      --bg: #260f17;
+      --bg-soft: #35151f;
+      --panel: rgba(75, 35, 42, .58);
+      --panel-solid: #3b1a24;
+      --text: #fff0df;
+      --muted: #d7b9ad;
+      --purple: #c98b70;
+      --purple-bright: #f0c9a0;
+      --line: rgba(232, 177, 137, .27);
+      --glow: rgba(218, 137, 102, .18);
       --radius: 20px;
       --max: 1120px;
     }
@@ -35,8 +35,8 @@
       margin: 0;
       color: var(--text);
       background:
-        radial-gradient(ellipse at 12% 8%, rgba(113, 57, 183, .20), transparent 34rem),
-        radial-gradient(ellipse at 92% 38%, rgba(91, 54, 159, .15), transparent 32rem),
+        radial-gradient(ellipse at 12% 8%, rgba(177, 91, 83, .22), transparent 34rem),
+        radial-gradient(ellipse at 92% 38%, rgba(139, 73, 70, .18), transparent 32rem),
         var(--bg);
       font-family: "DM Sans", sans-serif;
       line-height: 1.7;
@@ -50,7 +50,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(13, 9, 24, .82);
+      background: rgba(38, 15, 23, .88);
       border-bottom: 1px solid rgba(190, 145, 255, .12);
       backdrop-filter: blur(18px);
     }
@@ -134,14 +134,14 @@
     }
 
     .gradient-text {
-      background: linear-gradient(100deg, #f0dfff 5%, #c49aff 55%, #9c79ff 100%);
+      background: linear-gradient(100deg, #fff0d8 5%, #e9b994 55%, #c77e68 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
 
     .hero h2 {
-      color: #ded0f4;
+      color: #e9c8b7;
       font-size: clamp(1.1rem, 2vw, 1.4rem);
       font-weight: 500;
       margin: 0 0 18px;
@@ -171,10 +171,10 @@
     }
 
     .button.primary {
-      color: #170d27;
+      color: #32151d;
       border-color: transparent;
-      background: linear-gradient(100deg, #d8b8ff, #a77bfa);
-      box-shadow: 0 8px 28px rgba(154, 103, 255, .2);
+      background: linear-gradient(100deg, #f1c99f, #c57d68);
+      box-shadow: 0 8px 28px rgba(208, 132, 103, .2);
     }
 
     .button.secondary {
@@ -195,22 +195,22 @@
 
     .portrait-glow {
       position: absolute;
-      width: min(340px, 80vw);
+      width: min(240px, 50vw);
       aspect-ratio: 1;
       border-radius: 50%;
-      background: rgba(137, 83, 218, .18);
+      background: rgba(189, 111, 89, .18);
       filter: blur(38px);
     }
 
     .portrait {
       position: relative;
-      width: min(300px, 75vw);
+      width: min(200px, 44vw);
       aspect-ratio: 1;
       object-fit: cover;
       object-position: center;
-      border-radius: 32px;
-      border: 1px solid rgba(207, 171, 255, .45);
-      box-shadow: 0 25px 80px rgba(0,0,0,.35), 0 0 45px rgba(153, 100, 255, .16);
+      border-radius: 50%;
+      border: 2px solid rgba(239, 194, 151, .65);
+      box-shadow: 0 25px 80px rgba(0,0,0,.35), 0 0 45px rgba(208, 132, 103, .16);
       background: var(--panel-solid);
     }
 
@@ -221,8 +221,8 @@
       padding: 10px 15px;
       border: 1px solid var(--line);
       border-radius: 14px;
-      background: rgba(26, 18, 48, .92);
-      color: #e6d6ff;
+      background: rgba(59, 26, 36, .94);
+      color: #f4d7bd;
       font-size: .82rem;
       backdrop-filter: blur(12px);
     }
@@ -231,7 +231,7 @@
     section { padding: 84px 0; }
 
     .section-alt {
-      background: linear-gradient(110deg, rgba(43, 26, 70, .35), rgba(18, 12, 31, .25));
+      background: linear-gradient(110deg, rgba(104, 48, 53, .28), rgba(43, 20, 28, .22));
       border-top: 1px solid rgba(190,145,255,.10);
       border-bottom: 1px solid rgba(190,145,255,.10);
     }
@@ -253,7 +253,7 @@
     .section-heading p { color: var(--muted); margin: 0; }
 
     .about-card, .card {
-      background: linear-gradient(145deg, rgba(39, 26, 62, .78), rgba(21, 15, 36, .88));
+      background: linear-gradient(145deg, rgba(79, 38, 44, .78), rgba(45, 21, 29, .88));
       border: 1px solid var(--line);
       border-radius: var(--radius);
       box-shadow: 0 18px 50px rgba(0,0,0,.12);
@@ -282,8 +282,8 @@
 
     .card:hover {
       transform: translateY(-5px);
-      border-color: rgba(194, 151, 255, .48);
-      box-shadow: 0 18px 45px rgba(107, 64, 173, .14);
+      border-color: rgba(239, 194, 151, .48);
+      box-shadow: 0 18px 45px rgba(150, 79, 68, .14);
     }
 
     .card h3 { margin: 0 0 16px; font-size: 1.08rem; }
@@ -293,8 +293,8 @@
       display: inline-flex;
       padding: 7px 11px;
       border-radius: 999px;
-      color: #dfccfa;
-      background: rgba(166, 119, 235, .11);
+      color: #f1d2bc;
+      background: rgba(205, 135, 105, .12);
       border: 1px solid rgba(190, 145, 255, .16);
       font-size: .82rem;
     }
@@ -320,7 +320,12 @@
     }
 
     .project-card h3 { margin: 0 0 12px; font-size: 1.18rem; }
-    .project-card p { color: var(--muted); margin: 0 0 22px; font-size: .94rem; }
+
+    .project-card p {
+      color: var(--muted);
+      margin: 0 0 22px;
+      font-size: .94rem;
+    }
 
     .project-links {
       display: flex;
@@ -340,11 +345,13 @@
     .text-link:hover { color: white; border-color: white; }
 
     .project-number {
-      color: rgba(202, 169, 255, .5);
+      color: rgba(239, 194, 151, .55);
       font: 700 1.3rem "Manrope", sans-serif;
     }
 
-    /* Certifications */
+    /* Training and certificates */
+    .training { max-width: 850px; margin: auto; }
+    .training p, .cert-card p { color: var(--muted); margin: 0; }
     .cert-card { min-height: 120px; }
     .cert-card h3 { margin: 0 0 8px; font-size: 1rem; }
 
@@ -357,7 +364,7 @@
     /* Contact */
     .contact-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 16px;
     }
 
@@ -406,11 +413,17 @@
         scroll-behavior: auto !important;
         transition-duration: .01ms !important;
       }
+
       .reveal { opacity: 1; transform: none; }
     }
 
     @media (max-width: 850px) {
-      .hero { grid-template-columns: 1fr .7fr; gap: 28px; min-height: auto; }
+      .hero {
+        grid-template-columns: 1fr .7fr;
+        gap: 28px;
+        min-height: auto;
+      }
+
       .skill-groups { grid-template-columns: repeat(2, 1fr); }
       .contact-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -430,7 +443,7 @@
         flex-direction: column;
         align-items: flex-start;
         gap: 16px;
-        background: rgba(13,9,24,.98);
+        background: rgba(38,15,23,.98);
         border-bottom: 1px solid var(--line);
       }
 
@@ -447,8 +460,13 @@
       .hero-copy { margin-inline: auto; }
       .hero-actions { justify-content: center; }
       .portrait-wrap { grid-row: 1; }
-      .portrait { width: min(220px, 65vw); border-radius: 26px; }
-      .portrait-note { right: max(0px, calc(50% - 150px)); }
+
+      .portrait {
+        width: min(165px, 44vw);
+        border-radius: 50%;
+      }
+
+      .portrait-note { right: max(0px, calc(50% - 125px)); }
       section { padding: 66px 0; }
       .about-card { padding: 24px; }
 
@@ -460,13 +478,13 @@
 </head>
 
 <body>
-  <!-- NAVIGATION -->
   <div class="nav-shell">
     <nav class="wrap" aria-label="Main navigation">
       <a class="brand" href="#home">tia<span>.</span></a>
 
-      <button class="menu-toggle" type="button"
-        aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        Menu
+      </button>
 
       <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
@@ -479,7 +497,6 @@
   </div>
 
   <main>
-    <!-- HERO -->
     <header class="hero wrap" id="home">
       <div class="hero-content">
         <div class="eyebrow">Hello, welcome to my portfolio</div>
@@ -503,12 +520,10 @@
 
       <div class="portrait-wrap">
         <div class="portrait-glow"></div>
-        <img class="portrait" src="mypic.png" alt="Portrait of Tia Moncy">
-        <div class="portrait-note">Curious mind. Continuous learner.</div>
+        <img class="portrait" src="mypic.jpeg" alt="Portrait of Tia Moncy">
       </div>
     </header>
 
-    <!-- ABOUT -->
     <section class="section-alt reveal" id="about">
       <div class="wrap">
         <div class="section-heading">
@@ -533,7 +548,6 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
     <section class="wrap reveal" id="skills">
       <div class="section-heading">
         <div class="eyebrow">What I work with</div>
@@ -601,7 +615,6 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
     <section class="section-alt reveal" id="projects">
       <div class="wrap">
         <div class="section-heading">
@@ -616,15 +629,15 @@
               <h3>ClockIn System</h3>
               <span class="project-number">01</span>
             </div>
+
             <p>
               A MERN-stack employee attendance and payroll application with role-based
               authentication, salary processing, and dashboard insights.
             </p>
+
             <div class="project-links">
-              <a class="text-link" href="https://lnkd.in/gd5njARn"
-                target="_blank" rel="noopener noreferrer">Live project ↗</a>
-              <a class="text-link" href="https://lnkd.in/g9ykyU2i"
-                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="text-link" href="https://lnkd.in/gd5njARn" target="_blank" rel="noopener noreferrer">Live project ↗</a>
+              <a class="text-link" href="https://lnkd.in/g9ykyU2i" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </article>
 
@@ -633,17 +646,15 @@
               <h3>Netflix ML Dashboard</h3>
               <span class="project-number">02</span>
             </div>
+
             <p>
               An exploratory data analysis and machine-learning project with an interactive
               Streamlit dashboard for visualizing trends and predictions.
             </p>
+
             <div class="project-links">
-              <a class="text-link"
-                href="https://netflix-data-analysis-dashboard-4wpmgnqok7xyayyrjv82at.streamlit.app/"
-                target="_blank" rel="noopener noreferrer">Live project ↗</a>
-              <a class="text-link"
-                href="https://github.com/tia-345/netflix-data-analysis-dashboard"
-                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="text-link" href="https://netflix-data-analysis-dashboard-4wpmgnqok7xyayyrjv82at.streamlit.app/" target="_blank" rel="noopener noreferrer">Live project ↗</a>
+              <a class="text-link" href="https://github.com/tia-345/netflix-data-analysis-dashboard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </article>
 
@@ -652,15 +663,15 @@
               <h3>Attendance Planner</h3>
               <span class="project-number">03</span>
             </div>
+
             <p>
               A React application that calculates attendance scenarios and helps students
               plan how to maintain their required attendance percentage.
             </p>
+
             <div class="project-links">
-              <a class="text-link" href="https://attendance-app-self.vercel.app/"
-                target="_blank" rel="noopener noreferrer">Live project ↗</a>
-              <a class="text-link" href="https://github.com/tia-345/Attendance-App"
-                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="text-link" href="https://attendance-app-self.vercel.app/" target="_blank" rel="noopener noreferrer">Live project ↗</a>
+              <a class="text-link" href="https://github.com/tia-345/Attendance-App" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </article>
 
@@ -669,15 +680,15 @@
               <h3>Invoice Web App</h3>
               <span class="project-number">04</span>
             </div>
+
             <p>
               An invoice-generation web application with real-time calculations and
               print-ready output for business use.
             </p>
+
             <div class="project-links">
-              <a class="text-link" href="https://invoice-app-construction.netlify.app/"
-                target="_blank" rel="noopener noreferrer">Live project ↗</a>
-              <a class="text-link" href="https://github.com/tia-345/invoice-app"
-                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="text-link" href="https://invoice-app-construction.netlify.app/" target="_blank" rel="noopener noreferrer">Live project ↗</a>
+              <a class="text-link" href="https://github.com/tia-345/invoice-app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </article>
 
@@ -686,22 +697,21 @@
               <h3>Endocrine Website</h3>
               <span class="project-number">05</span>
             </div>
+
             <p>
-              An interactive educational website designed to make endocrine-system
-              concepts easier to explore through structured content and quizzes.
+              An interactive educational website designed to make endocrine-system concepts
+              easier to explore through structured content and quizzes.
             </p>
+
             <div class="project-links">
-              <a class="text-link" href="https://endocrineapp.netlify.app/"
-                target="_blank" rel="noopener noreferrer">Live project ↗</a>
-              <a class="text-link" href="https://github.com/tia-345/endocrine-react-app"
-                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="text-link" href="https://endocrineapp.netlify.app/" target="_blank" rel="noopener noreferrer">Live project ↗</a>
+              <a class="text-link" href="https://github.com/tia-345/endocrine-react-app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CERTIFICATIONS -->
     <section class="section-alt reveal" id="certifications">
       <div class="wrap">
         <div class="section-heading">
@@ -769,7 +779,6 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
     <section class="wrap reveal" id="contact">
       <div class="section-heading">
         <div class="eyebrow">Say hello</div>
@@ -790,15 +799,25 @@
         <article class="card contact-card">
           <div class="contact-icon" aria-hidden="true">in</div>
           <h3>LinkedIn</h3>
-          <a href="https://www.linkedin.com/in/tia-moncy-001020342"
-            target="_blank" rel="noopener noreferrer">Connect with me ↗</a>
+          <a href="https://www.linkedin.com/in/tia-moncy-001020342" target="_blank" rel="noopener noreferrer">Connect with me ↗</a>
         </article>
 
         <article class="card contact-card">
           <div class="contact-icon" aria-hidden="true">⌘</div>
           <h3>GitHub</h3>
-          <a href="https://github.com/tia-345"
-            target="_blank" rel="noopener noreferrer">Explore my repositories ↗</a>
+          <a href="https://github.com/tia-345" target="_blank" rel="noopener noreferrer">Explore my repositories ↗</a>
+        </article>
+
+        <article class="card contact-card">
+          <div class="contact-icon" aria-hidden="true">☎</div>
+          <h3>Phone</h3>
+          <a href="tel:+919633808377">+91 96338 08377</a>
+        </article>
+
+        <article class="card contact-card">
+          <div class="contact-icon" aria-hidden="true">◎</div>
+          <h3>Instagram</h3>
+          <a href="https://www.instagram.com/_tia_moncy_/" target="_blank" rel="noopener noreferrer">@_tia_moncy_ ↗</a>
         </article>
       </div>
     </section>
@@ -843,7 +862,6 @@
       revealItems.forEach(item => item.classList.add("visible"));
     }
 
-    // Automatically update footer year
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
